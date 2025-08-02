@@ -1,0 +1,277 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.search-parent{
+    position: relative;
+
+}
+
+.text{
+    padding-left: 20px;
+}
+.search-parent input{
+    background-color: #F1F1F1;
+    border-radius: 60px;
+    width: 500px;
+    height: 48px;
+    border: none;
+
+}
+.search-parent i{
+    position: absolute;
+    top: 17px;
+
+    right: 20px;
+    
+    
+}
+.nav-item{
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 5px;
+}
+.nav-item li a{
+    text-decoration: none;
+    gap: 5px;
+    list-style: none;
+    color: #707070;
+    font-size: 16px;
+    font-weight: 600;
+}
+.container{
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.line{
+    font-weight: 700;
+    font-size: 40px;
+}
+.banner{
+    max-width: 1212px;
+    max-height: 455px;
+    background-color: #FEEAE9;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+    border-radius: 10px 10px;
+}
+.number{
+    font-weight: 500;
+    font-size: 2rem;
+    color: #FF136F;
+    display: block;
+
+}
+.head{
+    font-weight: 700;
+    font-size: 3rem;
+}
+.write{
+    font-weight: 500;
+    font-size: 1rem;
+    max-width: 456px;
+}
+
+.buton{
+    width: 168px;
+    height: 52px;
+    border-radius: 6px;
+    background-color: #FF136F;
+    color: white;
+    position: relative;
+}
+.button i{
+    position: absolute;
+    left: 0px;
+    color: white;
+}
+.banner img{
+    width: 402px;
+    height: 378px;
+}
+.categories{
+    margin: 0 auto;
+    width: 1128px;
+    height: 198px;
+}
+.categorie-card{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    max-width: 359px;
+    height: 120px;
+    flex: 1;
+}
+.categorie-card img{
+    width: 68px;
+    height: 90px;
+}
+.categorie-card h3{
+    color: white;
+    font-weight: 600;
+    font-size: 36px;
+}
+.categories-card-container{
+    display: flex;
+    gap: 26px;
+}
+.categorie-card-1{
+    background: linear-gradient(
+
+    #FF9C35
+    ) ;
+    max-width: 359px;
+    max-height: 50px;
+    border-radius: 10px;
+
+}
+.categorie-card-2{
+    background-color: #FF589B;
+    max-width: 359px;
+    max-height: 50px;
+    border-radius: 10px;
+
+}
+.categorie-card-3{
+    background-color: #3F07F8;
+    max-width: 359px;
+    max-height: 50px;
+    border-radius: 10px;
+}
+.shoes-selection{
+    background-color: #F4F4F4;
+    padding: 50px 0;
+    margin: 0 auto;
+    width: 1128px;
+    height: 198px;
+}
+.shoe-card-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.shoe-card{
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+    flex: 1;
+    
+    
+}
+.shoe-card .buton{
+    background-color: black;
+    color: white;
+    width: 168px;
+    height: 52px;
+}
+.shoe-card img{
+    width: 336px;
+    height: 202px;
+
+}
+.card-price{
+    display: block;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.bag-selection{
+    background-color: #F4F4F4;
+    padding: 50px 0;
+    margin: 0 auto;
+    width: 1128px;
+    height: 450px;
+    margin-top: 300px;
+    margin-bottom: 200px;
+
+}
+
+.bag-card-container{
+    display: flex;
+    gap: 15px;
+}
+.bag-card{
+    width: 380px;
+    height: 584px;
+    background-color: #FFFFFF;
+    text-align: center;
+    gap: 15px;
+}
+
+.bag-price{
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+
+.bag-card img{
+    width: 290px;
+    height: 290px;
+}
+
+.bag-card  button{
+    background-color: black;
+    color: white;
+    width: 168px;
+    height: 52px;
+}
+.last{
+    max-width: 1212px;
+    max-height: 600px;
+    margin: 0 auto;
+    background-color: #FFF2F1;
+    text-align: center;
+    padding: 25px 15px;
+    
+    
+}
+#tex{
+    width: 300px;
+    height: 50px;
+    text-align: center;align-items: end;
+    padding-right: 20px;
+
+}
+
+.but{
+    width: 157px;
+    height: 73px;
+    background-color: #FF136F;
+    color: white;
+    font-size: 20px;
+}
+.ui{
+    align-items: end;
+    width: 683px;
+    height: 73px;
+    text-align: end;
+
+
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width:556px) 
+{
+   .categories-card-container nav, .nav-item, .banner, .categorie-card{
+    flex-direction: column;
+   }
+
+    
+}
+    
+
